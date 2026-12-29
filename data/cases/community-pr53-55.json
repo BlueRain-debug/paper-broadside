@@ -1,0 +1,67 @@
+[
+  {
+    "id": "PIR-2026-000066",
+    "title": "BigMoMo: Efficient Inference of Large-Scale MoE with Speculative Decoding on Mobile Devices",
+    "journal": "arXiv:2609.14643v2",
+    "published": "2026-10-03",
+    "paperUrl": "https://arxiv.org/abs/2609.14643v2",
+    "scope": "泛 AI",
+    "claim": "相对最强推测式 MoE 基线，v2 摘要和引言报告平均加速 1.82×，第 5.2 节和结论报告平均加速 1.76×。",
+    "category": "数值与统计",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "两处均值各自包含哪些模型、设备和基准，如何加权？",
+        "resolved": false
+      }
+    ]
+  },
+  {
+    "id": "PIR-2026-000067",
+    "title": "HeRo: Adaptive Orchestration of Agentic RAG on Heterogeneous Mobile SoC",
+    "journal": "arXiv:2603.01661v2（DAC 2026 公开稿）",
+    "published": "2026-06-13",
+    "paperUrl": "https://arxiv.org/abs/2603.01661v2",
+    "scope": "泛 AI",
+    "claim": "HeRo 公开稿图 5、6 的部分红线读数无法用同组 GPU 和 HeRo 延迟柱之比还原。图 5 的 Workflow 2、8Gen3、WikiMultihop 组柱比约 4.30×，红标约 10.93×。",
+    "category": "数值与统计",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "红线以哪个系统为基线，采用逐查询比值的均值还是延迟均值之比？柱和线筛选的查询是否相同？",
+        "resolved": false
+      }
+    ],
+    "doi": "10.1145/3770743.3804310"
+  },
+  {
+    "id": "PIR-2026-000068",
+    "title": "InfiNAS: Architecture Search of Infinite-Dimensional Neural Networks",
+    "journal": "IEEE ISCAS 2026（作者公开稿）",
+    "published": "2026-05-24",
+    "paperUrl": "https://zhengzihaopku.github.io/files/ISCAS_2026_InfiNAS/InfiNAS.pdf",
+    "scope": "泛 AI",
+    "claim": "InfiNAS 作者公开稿第 4 页的 CIFAR-100 表 III、IV 与表 V 在三组相同的 (Order, Rank) 标签下给出不同的 FLOPs 和 Top-1 准确率。",
+    "category": "数值与统计",
+    "level": "E2",
+    "assessment": "未评估",
+    "status": "未发现公开处理",
+    "created": "2026-12-30",
+    "updated": "2026-12-30",
+    "questions": [
+      {
+        "text": "固定阶或秩的扫描与最优组合搜索，在相同标签下是否使用相同的网络深度、通道数和逐块配置？",
+        "resolved": false
+      }
+    ],
+    "doi": "10.1109/ISCAS66217.2026.11562843"
+  }
+]

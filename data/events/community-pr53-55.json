@@ -1,0 +1,23 @@
+[
+  {
+    "id": "EVT-000066",
+    "caseId": "PIR-2026-000066",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #53（EVID-000070）。核对公开稿并复算附件，列为 E2、未评估。数值相同不能说明摘要取用了表 9 的最大值。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/53"
+  },
+  {
+    "id": "EVT-000067",
+    "caseId": "PIR-2026-000067",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #54（EVID-000071）。核对公开稿并复算附件，列为 E2、未评估。第 6.1 节说明剔除了异常轨迹，逐查询比值平均或样本筛选差异均可能影响结果。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/54"
+  },
+  {
+    "id": "EVT-000068",
+    "caseId": "PIR-2026-000068",
+    "date": "2026-12-30",
+    "description": "首次登记 PR #55（EVID-000072）。核对公开稿并复算附件，列为 E2、未评估。同一标签可能对应不同搜索所得架构。",
+    "source": "https://github.com/stlin256/paper-broadside/pull/55"
+  }
+]

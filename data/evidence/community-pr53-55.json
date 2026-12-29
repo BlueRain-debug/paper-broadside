@@ -1,0 +1,101 @@
+[
+  {
+    "id": "EVID-000070",
+    "caseId": "PIR-2026-000066",
+    "position": "支持",
+    "description": "第 5.2 节的四项显示值 1.73、1.47、1.80、2.03 的算术均值为 1.7575，几何均值约为 1.746。表 9 的三机对比中，OnePlus 15 的 552.6 / 304.4 约为 1.82，也是该表最大值。",
+    "source": "https://arxiv.org/abs/2609.14643v2",
+    "credit": "Li 等的公开稿，@qianyan05 核对与复算（PR #53）",
+    "rights": "原创文档和脚本按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "method": "对照 v1（2026-09-13）与 v2 第 1、2、9、12 页。引言由 maximum 改为 mean。分别复算第 5.2 节的四项均值和表 9 的设备耗时比。维护侧用 Python 3.14.6 重跑脚本，与所附输出逐行一致。",
+    "model": "Codex CLI（投稿人披露，未列具体模型版本），维护侧由 OpenAI Codex 辅助核对。",
+    "limitations": "数值相同不能说明摘要取用了表 9 的最大值。两处可能采用不同聚合口径，未取得逐项原始记录或重跑真机实验。",
+    "contributor": "@qianyan05",
+    "review": "来源已核对",
+    "independence": "两版论文同源，脚本使用文中已舍入的数值。",
+    "parents": [],
+    "group": "bigmomo-2609-14643",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/2ac6f3e99ac2bcc6b129dbba64c0651ab2845d6b/submissions/bigmomo-2609-14643-tpot-and-platform-inconsistency/README.md",
+    "code": "https://github.com/stlin256/paper-broadside/blob/2ac6f3e99ac2bcc6b129dbba64c0651ab2845d6b/submissions/bigmomo-2609-14643-tpot-and-platform-inconsistency/evidence/verify.py",
+    "attachments": [
+      {
+        "label": "verify.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/2ac6f3e99ac2bcc6b129dbba64c0651ab2845d6b/submissions/bigmomo-2609-14643-tpot-and-platform-inconsistency/evidence/verify.py"
+      },
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/2ac6f3e99ac2bcc6b129dbba64c0651ab2845d6b/submissions/bigmomo-2609-14643-tpot-and-platform-inconsistency/evidence/verify_output.txt"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000071",
+    "caseId": "PIR-2026-000067",
+    "position": "支持",
+    "description": "第 6.2 节报告相对 GPU 最高 10.94×。图 5 对应组延迟读数约 31.05 和 7.21 秒。Workflow 3、8Gen3 的两根截顶柱改用图中标注的 47 和 49 秒后，柱比约 3.49× 和 3.87×，红标约 8.31× 和 10.66×。",
+    "source": "https://arxiv.org/abs/2603.01661v2",
+    "credit": "Li 等的公开稿，@qianyan05 核对与复算（PR #54）",
+    "rights": "原创文档和脚本按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "method": "核对第 5–6 页，用 PyMuPDF 1.28.2 按双轴网格标定第 6 页的矢量坐标。柱比取自舍入前读数，截顶替换另算。图 5 横轴的 Truthful 与 WikiMultihop 之间还有 Hotpot。维护侧用 Python 3.14.6 重跑脚本，与所附输出逐行一致。",
+    "model": "Codex CLI（投稿人披露，未列具体模型版本），维护侧由 OpenAI Codex 辅助核对。",
+    "limitations": "第 6.1 节说明剔除了异常轨迹，逐查询比值平均或样本筛选差异均可能影响结果。未取得绘图数据、重跑实验或核对 ACM 出版版。DOI 仅关联会议记录，其题名使用 Retrieval-Augmented Generation。",
+    "contributor": "@qianyan05",
+    "review": "来源已核对",
+    "independence": "arXiv v2 与合作者网站的公开 PDF 字节一致。图、脚本读数与人工代入都依赖该稿，不能互作独立印证。",
+    "parents": [],
+    "group": "hero-2603-01661",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/0c45ccd7abe2590be8b20ca4a7d506b6c3d1dd90/submissions/hero-2603-01661-figure-bar-speedup-mismatch/README.md",
+    "code": "https://github.com/stlin256/paper-broadside/blob/0c45ccd7abe2590be8b20ca4a7d506b6c3d1dd90/submissions/hero-2603-01661-figure-bar-speedup-mismatch/evidence/verify_hero_vectors.py",
+    "attachments": [
+      {
+        "label": "verify_hero_vectors.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/0c45ccd7abe2590be8b20ca4a7d506b6c3d1dd90/submissions/hero-2603-01661-figure-bar-speedup-mismatch/evidence/verify_hero_vectors.py"
+      },
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/0c45ccd7abe2590be8b20ca4a7d506b6c3d1dd90/submissions/hero-2603-01661-figure-bar-speedup-mismatch/evidence/verify_output.txt"
+      }
+    ]
+  },
+  {
+    "id": "EVID-000072",
+    "caseId": "PIR-2026-000068",
+    "position": "支持",
+    "description": "在 (8, 5) 下，表 III 与 V 均列 1.07 M 参数、2.62 MB 内存访问量，FLOPs 分别为 5.25 M 和 6.63 M，Top-1 为 74.53% 和 75.65%。在 (4, 9) 和 (6, 9) 下，表 V 比表 IV 均多 0.63 M FLOPs，内存访问量分别多 0.07 和 0.03 MB。",
+    "source": "https://zhengzihaopku.github.io/files/ISCAS_2026_InfiNAS/InfiNAS.pdf",
+    "credit": "Chen 等的公开稿，@qianyan05 核对与复算（PR #55）",
+    "rights": "原创文档和脚本按 MITNC-1.0 授权，原创数据按 CC BY 4.0 授权。第三方材料保留原许可。",
+    "method": "核对第 IV-B、IV-C 节和表 II–V。按正文为表 III 固定 Order 8、表 IV 固定 Rank 9，逐组复算表 V 相对两表的差值。表 II 只有 Order，未据此推定 Rank。维护侧用 Python 3.14.6 重跑脚本，与所附输出逐行一致。",
+    "model": "Codex CLI（投稿人披露，未列具体模型版本），维护侧由 OpenAI Codex 辅助核对。",
+    "limitations": "同一标签可能对应不同搜索所得架构。未取得逐行配置和训练记录，未重训模型或核对 IEEE 出版版。不能据此认定发生了排版或实验错误。",
+    "contributor": "@qianyan05",
+    "review": "来源已核对",
+    "independence": "各表及脚本输入均来自同一份作者公开稿，未作跨论文归因。",
+    "parents": [],
+    "group": "infinas-iscas-2026",
+    "replicated": false,
+    "response": false,
+    "imported": false,
+    "date": "2026-12-30",
+    "materials": "https://github.com/stlin256/paper-broadside/blob/df729a69c5f18313c607c6e432a4171fbcc6aa16/submissions/infinas-iscas2026-table-contradictions-and-infinet-reuse/README.md",
+    "code": "https://github.com/stlin256/paper-broadside/blob/df729a69c5f18313c607c6e432a4171fbcc6aa16/submissions/infinas-iscas2026-table-contradictions-and-infinet-reuse/evidence/verify.py",
+    "attachments": [
+      {
+        "label": "verify.py",
+        "url": "https://github.com/stlin256/paper-broadside/blob/df729a69c5f18313c607c6e432a4171fbcc6aa16/submissions/infinas-iscas2026-table-contradictions-and-infinet-reuse/evidence/verify.py"
+      },
+      {
+        "label": "verify_output.txt",
+        "url": "https://github.com/stlin256/paper-broadside/blob/df729a69c5f18313c607c6e432a4171fbcc6aa16/submissions/infinas-iscas2026-table-contradictions-and-infinet-reuse/evidence/verify_output.txt"
+      }
+    ]
+  }
+]
